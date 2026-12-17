@@ -14,7 +14,7 @@ const Team = () => {
   const name = params.name.replace("_", " ");
   let navigate = useNavigate();
 
-  useEffect(() => {
+  /*useEffect(() => {
     const getSchedule = async () => {
       const schedule = await fetch(findTeamByName + name);
       schedule
@@ -26,7 +26,7 @@ const Team = () => {
     };
     getSchedule();
 
-  }, []);
+  }, []);*/
 
   return (
     <div className="container">

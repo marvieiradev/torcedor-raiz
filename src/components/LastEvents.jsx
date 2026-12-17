@@ -8,7 +8,7 @@ const LastEvents = ({ id, size, style }) => {
         const getLastEvents = async () => {
             const schedule = await fetch(searchEvents + id + "/events/last/0");
             schedule.json().then((json) => {
-                setLastEvents(json.events.reverse());
+                setLastEvents(json.events);
             });
         };
         getLastEvents();

@@ -6,7 +6,7 @@ const NextEvents = ({ id, size, style }) => {
 
   useEffect(() => {
     const getNextEvents = async () => {
-      const schedule = await fetch(searchEvents + id + "/events/next/0");
+      const schedule = await fetch(searchEvents + id + "/events/next/0", { "mode": "cors" });
       schedule.json().then((json) => {
         setNextEvents(json.events);
       });

@@ -8,10 +8,10 @@ export function Home() {
             <div className="flex flex-col flex-1 min-h-screen items-center">
                 <HeaderCommon fav={"hidden"} />
                 <div className="flex flex-col justify-center w-full max-w-[1280px]">
-                    <h1 className="text-xl lg:text-2xl text-center font-semibold text-string mt-2 mb-4 lg:mb-10 lg:mt-4">
+                    <h1 className="text-xl lg:text-2xl text-center font-semibold text-string mt-4 mb-6 lg:mb-10 lg:mt-6">
                         Selecione um país ou liga
                     </h1>
-                    <div className="grid grid-cols-2 gap-x-3 gap-y-3 xs:grid-cols-2 sm:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 lg:gap-5 px-4 place-items-center">
+                    <div className="grid grid-cols-2 gap-4 xs:grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 lg:gap-5 px-4 place-items-center">
                         {
                             leagues.map((l) => (
                                 <div
