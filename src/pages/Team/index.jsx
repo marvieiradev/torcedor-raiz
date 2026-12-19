@@ -14,7 +14,7 @@ const Team = () => {
   const name = params.name.replace("_", " ");
   let navigate = useNavigate();
 
-  /*useEffect(() => {
+  useEffect(() => {
     const getSchedule = async () => {
       const schedule = await fetch(findTeamByName + name);
       schedule
@@ -22,11 +22,11 @@ const Team = () => {
         .then((json) => {
           setTeamId(json.results[0].entity.id);
         })
-        .catch(() => navigate("/error"));
+        .catch(() => console.log("")/*navigate("/error")*/);
     };
     getSchedule();
 
-  }, []);*/
+  }, []);
 
   return (
     <div className="container">
